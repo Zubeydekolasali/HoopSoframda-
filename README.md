@@ -50,3 +50,12 @@ git clone https://github.com/Zubeydekolasali/hoop_soframda.git
 
 Uygulama varsayılan olarak `http://localhost:8080` portunda çalışacaktır.
 H2 Veritabanı konsoluna `http://localhost:8080/h2-console` adresinden erişebilirsiniz.
+📝 API Endpointleri
+GET /products: Tüm ürünleri listeler.
+
+POST /products: Yeni ürün ekler (Admin yetkisi gerekir).
+
+DELETE /products/{id}: Ürün siler (Admin yetkisi gerekir).
+
+POST /orders: Sipariş oluşturur (Müşteri/Admin yetkisi).
+
